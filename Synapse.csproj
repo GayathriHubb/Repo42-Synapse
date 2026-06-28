@@ -1,0 +1,64 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>radiation.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="CarRacing\**" />
+    <Compile Remove="CompareImages\NewFolder\**" />
+    <Compile Remove="FlappyBirdGame\**" />
+    <Compile Remove="MultipleChoiceQuizApp\**" />
+    <Compile Remove="NewFolder4\**" />
+    <Compile Remove="NewFolder5\**" />
+    <EmbeddedResource Remove="CarRacing\**" />
+    <EmbeddedResource Remove="CompareImages\NewFolder\**" />
+    <EmbeddedResource Remove="FlappyBirdGame\**" />
+    <EmbeddedResource Remove="MultipleChoiceQuizApp\**" />
+    <EmbeddedResource Remove="NewFolder4\**" />
+    <EmbeddedResource Remove="NewFolder5\**" />
+    <None Remove="CarRacing\**" />
+    <None Remove="CompareImages\NewFolder\**" />
+    <None Remove="FlappyBirdGame\**" />
+    <None Remove="MultipleChoiceQuizApp\**" />
+    <None Remove="NewFolder4\**" />
+    <None Remove="NewFolder5\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Tools\SynapseIcon.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\Bird1.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\Release\net10.0-windows\Radiation.ico" />
+    <Content Include="Radiation.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="NewFolder\" />
+    <Folder Include="QuizApp2\Properties\" />
+    <Folder Include="Tools\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="bin\Release\net10.0-windows\Synapse.pdb" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Methods">
+      <HintPath>..\..\WinFormsCL1\Methods\bin\Debug\net8.0-windows7.0\Methods.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
